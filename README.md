@@ -10,7 +10,7 @@ Fənn: Rəqəmsal Texnologiyaların və Proqramlaşdırmanın Əsasları (Payız
 - **Mərhələ 2 (`enver-merhele-2` — Təmizləmə və `pivot_table`):** Ənvər Tağıyev
 - **Mərhələ 3 (`aysun-merhele-3` — Faiz dəyişməsi və səbət indeksi):** Aysun İxtiyarova
 - **Mərhələ 4 (`duygu-merhele-4` — Vizuallaşdırma və qrafiklər):** Duyğu Cəfərova
-- **Mərhələ 5–6 (`onur-merhele-5-6` — Bonus ML proqnoz modeli və yekun Excel hesabatı):** Onur İsmayılzadə
+- **Mərhələ 5–6 (`onur-merhele-5` — Bonus ML proqnoz modeli və yekun Excel hesabatı):** Onur İsmayılzadə
 
 ## Süni İntellekt (AI) İstifadəsi Qeydi
 Bu layihədə süni intellekt (AI) alətindən yalnız aşağıdakı məqsədlərlə istifadə olunmuşdur:
