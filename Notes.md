@@ -25,7 +25,7 @@
 ## 4. İş bölgüsü və GitHub strukturu
 - Mərhələ 1 (İdxal və diaqnoz): Vasif Hüseynov — `vasif-merhele-1` (`vasif_merhele_1.ipynb`)
 - Mərhələ 2 (Təmizləmə): Ənvər Tağıyev — `enver-merhele-2` (`enver_merhele_2.ipynb`)
-- Mərhələ 3 (Qiymət dəyişməsi): Aysun İxtiyarova — `aysun-merhele-3` (`aysun_merhele_3.ipynb`)
+- Mərhələ 3 (Qiymət dəyişməsi): Aysun İxtiyarova — `aysun-merhele-3` (`aysun_merhele_3.ipynb`) 
 - Mərhələ 4 (Vizuallaşdırma): Duyğu Cəfərova — `duygu-merhele-4` (`duygu_merhele_4.ipynb`)
 - Mərhələ 5 (Xətti reqressiya proqnozu): Onur İsmayılzadə — `main` (`qrup5_umumi.ipynb`)
 - Ümumi statistika: **6 branch, 14 commit, 5 merged Pull Request**.
